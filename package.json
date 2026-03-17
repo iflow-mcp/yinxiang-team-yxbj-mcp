@@ -1,10 +1,10 @@
 {
-  "name": "yxbj-mcp",
+  "name": "@iflow-mcp/yinxiang-team-yxbj-mcp",
   "type": "module",
   "version": "1.0.1",
   "main": "./build/index.js",
   "bin": {
-    "yxbj-mcp": "./build/index.js"
+    "iflow-mcp_yinxiang-team-yxbj-mcp": "./build/index.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
